@@ -46,8 +46,6 @@ reditorsupport.r
 reditorsupport.r-syntax
 rust-lang.rust-analyzer
 vadimcn.vscode-lldb
-visualstudioexptteam.intellicode-api-usage-examples
-visualstudioexptteam.vscodeintellicode
 vscjava.vscode-gradle
 vscjava.vscode-java-debug
 vscjava.vscode-java-dependency
